@@ -16,6 +16,12 @@ h2{font-size:1.1rem;color:#8051a0;border-bottom:1px solid #efddec;padding-bottom
 p,li{font-size:.95rem}
 a{color:#8051a0}
 footer{text-align:center;padding:24px;color:#8a788b;font-size:.8rem}
+
+/* 問い合わせ方法の選択（既存デザインに合わせた配色） */
+.contact-options{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 10px}
+.contact-button{display:inline-block;min-width:180px;flex:1;padding:13px 16px;border:1px solid #d9c2e9;border-radius:12px;background:#f7effc;color:#70478f;text-align:center;text-decoration:none;font-size:.95rem;font-weight:700;line-height:1.5}
+.contact-button:hover,.contact-button:focus-visible{background:#eee1f8;text-decoration:underline}
+.contact-note{font-size:.83rem;color:#74697a}
 </style>
 </head>
 <body>
@@ -51,7 +57,13 @@ footer{text-align:center;padding:24px;color:#8a788b;font-size:.8rem}
 <p>本アプリでは、端末のメールアプリを使用して開発者にお問い合わせいただけます。お問い合わせの際は、送信された内容、送信元メールアドレス、およびメール本文に含まれるアプリバージョン、Androidバージョン、端末名などの情報を、回答、問題の調査およびアプリの改善のために利用します。</p>
 <p>お問い合わせメールは、利用者がメールアプリから送信操作を行った場合に送信されます。</p>
 <p><strong>開発者：</strong>MURASAKIBOSHI</p>
-<p><strong>お問い合わせ先：</strong><a href="mailto:murasakiboshi.apps@gmail.com">murasakiboshi.apps@gmail.com</a></p>
+<p><strong>お問い合わせ先：</strong>murasakiboshi.apps@gmail.com</p>
+<p>お問い合わせの種類を選ぶと、件名と本文の入力ひな形が入ったメール作成画面が開きます。</p>
+<div class="contact-options">
+<a class="contact-button" href="mailto:murasakiboshi.apps@gmail.com?subject=%E3%80%90%E3%81%8A%E3%81%99%E3%81%97%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%91%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%AE%E5%A0%B1%E5%91%8A&amp;body=%E3%80%90%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%AE%E5%86%85%E5%AE%B9%E3%80%91%0A%0A%0A%E3%80%90%E7%99%BA%E7%94%9F%E3%81%97%E3%81%9F%E6%93%8D%E4%BD%9C%E3%83%BB%E7%8A%B6%E6%B3%81%E3%80%91%0A%0A%0A%E3%80%90%E3%82%A2%E3%83%97%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%88%E3%82%8F%E3%81%8B%E3%82%8B%E5%A0%B4%E5%90%88%EF%BC%89%E3%80%91%0A%0A%E3%80%90Android%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%88%E3%82%8F%E3%81%8B%E3%82%8B%E5%A0%B4%E5%90%88%EF%BC%89%E3%80%91%0A%0A%E3%80%90%E7%AB%AF%E6%9C%AB%E5%90%8D%EF%BC%88%E3%82%8F%E3%81%8B%E3%82%8B%E5%A0%B4%E5%90%88%EF%BC%89%E3%80%91%0A%0A">不具合の報告</a>
+<a class="contact-button" href="mailto:murasakiboshi.apps@gmail.com?subject=%E3%80%90%E3%81%8A%E3%81%99%E3%81%97%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%91%E3%81%94%E6%84%8F%E8%A6%8B%E3%83%BB%E3%81%94%E8%A6%81%E6%9C%9B&amp;body=%E3%80%90%E3%81%94%E6%84%8F%E8%A6%8B%E3%83%BB%E3%81%94%E8%A6%81%E6%9C%9B%E3%80%91%0A%0A%0A%E3%80%90%E3%82%A2%E3%83%97%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%88%E3%82%8F%E3%81%8B%E3%82%8B%E5%A0%B4%E5%90%88%EF%BC%89%E3%80%91%0A%0A%E3%80%90Android%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%88%E3%82%8F%E3%81%8B%E3%82%8B%E5%A0%B4%E5%90%88%EF%BC%89%E3%80%91%0A%0A%E3%80%90%E7%AB%AF%E6%9C%AB%E5%90%8D%EF%BC%88%E3%82%8F%E3%81%8B%E3%82%8B%E5%A0%B4%E5%90%88%EF%BC%89%E3%80%91%0A%0A">ご意見・ご要望</a>
+</div>
+<p class="contact-note">※ メールアプリが起動します。必要な内容を記入して送信してください。端末名やOSバージョンは自動取得されません。</p>
 </section>
 <section>
 <h2>6. 情報の保持と削除</h2>
