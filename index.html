@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#eee7fa">
+    <meta name="description" content="MURASAKIBOSHIの公式アプリ紹介サイト。毎日に、ちょっとした楽しさを。">
+    <title>MURASAKIBOSHI | アプリ紹介サイト</title>
+
+    <style>
+        :root {
+            --purple: #8062aa;
+            --purple-dark: #60438b;
+            --purple-light: #eee7fa;
+            --background: #fdfbff;
+            --text: #51425e;
+            --text-light: #796d86;
+            --border: #e5daef;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        a {
+            color: var(--purple-dark);
+            text-decoration: none;
+        }
+
+        /* ヘッダー */
+
+        header {
+            background: #f8f5ff;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-inner {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .logo {
+            color: var(--purple-dark);
+            font-size: 17px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* メインビジュアル */
+
+        .hero {
+            background: linear-gradient(
+                135deg, #f4effc, #e9dff8
+            );
+            text-align: center;
+            padding: 46px 20px 52px;
+        }
+
+        .star-art {
+            width: 280px;
+            max-width: 90%;
+            height: auto;
+            margin-bottom: 4px;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px;
+            color: var(--purple-dark);
+            font-size: clamp(26px, 6vw, 42px);
+            letter-spacing: 3px;
+        }
+
+        .catchphrase {
+            color: var(--purple-dark);
+            font-size: 19px;
+            font-weight: bold;
+            margin: 0 0 16px;
+        }
+
+        .hero-description {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 2;
+            margin: 0;
+        }
+
+        /* アプリ紹介 */
+
+        main {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 36px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 25px;
+            letter-spacing: 2px;
+            color: var(--purple-dark);
+            margin: 0 0 26px;
+        }
+
+        .app-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 26px;
+            margin-bottom: 22px;
+            box-shadow: 0 5px 20px rgba(96, 67, 139, 0.06);
+        }
+
+        .app-heading {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .app-icon {
+            width: 88px;
+            height: 88px;
+            border-radius: 20px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .app-name {
+            font-size: 22px;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .platform {
+            color: #9482a6;
+            font-size: 12px;
+            margin: 4px 0;
+        }
+
+        .app-catchphrase {
+            font-size: 14px;
+            margin: 4px 0 0;
+        }
+
+        .app-description {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.9;
+            margin: 22px 0;
+        }
+
+        .play-button {
+            display: block;
+            background: var(--purple);
+            color: white;
+            text-align: center;
+            font-weight: bold;
+            font-size: 15px;
+            padding: 13px 18px;
+            border-radius: 12px;
+            transition: background 0.2s;
+        }
+
+        .play-button:hover {
+            background: var(--purple-dark);
+        }
+
+        .privacy-link {
+            text-align: center;
+            margin: 15px 0 0;
+            font-size: 12px;
+        }
+
+        .privacy-link a:hover {
+            text-decoration: underline;
+        }
+
+        /* 新しいアプリのお知らせ */
+
+        .coming-soon {
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: #faf7ff;
+            padding: 28px 18px;
+            text-align: center;
+        }
+
+        .small-stars {
+            color: #a48ac4;
+            font-size: 28px;
+            letter-spacing: 5px;
+        }
+
+        .coming-soon h3 {
+            color: var(--purple);
+            font-size: 18px;
+            letter-spacing: 1px;
+            margin: 4px 0 8px;
+        }
+
+        .coming-soon p {
+            color: var(--text-light);
+            font-size: 13px;
+            margin: 0;
+        }
+
+        /* お問い合わせ */
+
+        .contact {
+            text-align: center;
+            padding: 36px 0 12px;
+        }
+
+        .contact h2 {
+            color: var(--purple-dark);
+            font-size: 17px;
+            margin: 0 0 8px;
+        }
+
+        .contact p {
+            font-size: 13px;
+            margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* フッター */
+
+        footer {
+            background: #e8dff4;
+            text-align: center;
+            color: var(--purple-dark);
+            font-size: 12px;
+            padding: 20px;
+            letter-spacing: 1px;
+        }
+
+        /* スマートフォン対応 */
+
+        @media (max-width: 480px) {
+
+            .header-inner {
+                padding: 14px 16px;
+            }
+
+            .logo {
+                font-size: 14px;
+                letter-spacing: 0.5px;
+            }
+
+            nav {
+                font-size: 11px;
+                gap: 12px;
+            }
+
+            .hero {
+                padding: 32px 16px 38px;
+            }
+
+            .hero h1 {
+                letter-spacing: 1px;
+            }
+
+            .catchphrase {
+                font-size: 17px;
+            }
+
+            main {
+                padding: 28px 16px;
+            }
+
+            .app-card {
+                padding: 20px;
+            }
+
+            .app-heading {
+                gap: 14px;
+            }
+
+            .app-icon {
+                width: 72px;
+                height: 72px;
+                border-radius: 16px;
+            }
+
+            .app-name {
+                font-size: 19px;
+            }
+
+            .app-catchphrase {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a class="logo" href="./">
+                ✦ MURASAKIBOSHI
+            </a>
+
+            <nav>
+                <a href="#apps">Apps</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+
+        <svg class="star-art"
+             viewBox="0 0 300 100"
+             xmlns="http://www.w3.org/2000/svg"
+             aria-hidden="true">
+
+            <circle cx="150" cy="50" r="43"
+                    fill="#e4d8f7"/>
+
+            <path d="M150 8
+                     Q156 44 192 50
+                     Q156 56 150 92
+                     Q144 56 108 50
+                     Q144 44 150 8Z"
+                  fill="#9875c5"/>
+
+            <g fill="#b397d7">
+                <path d="M83 14 Q85 25 96 27
+                         Q85 29 83 40 Q81 29 70 27
+                         Q81 25 83 14Z"/>
+
+                <path d="M222 54 Q224 65 235 67
+                         Q224 69 222 80 Q220 69 209 67
+                         Q220 65 222 54Z"/>
+
+                <path d="M205 6 L208 14 L216 17
+                         L208 20 L205 28 L202 20
+                         L194 17 L202 14Z"/>
+
+                <path d="M98 67 L100 74 L107 76
+                         L100 78 L98 85 L96 78
+                         L89 76 L96 74Z"/>
+
+                <circle cx="50" cy="58" r="3"/>
+                <circle cx="252" cy="25" r="3"/>
+                <circle cx="65" cy="83" r="2"/>
+                <circle cx="240" cy="90" r="2"/>
+            </g>
+
+        </svg>
+
+        <h1>MURASAKIBOSHI</h1>
+
+        <p class="catchphrase">
+            毎日に、ちょっとした楽しさを。
+        </p>
+
+        <p class="hero-description">
+            日々の暮らしが少し便利に、<br>
+            少し楽しくなるような<br>
+            スマートフォンアプリを制作しています。
+        </p>
+
+    </section>
+
+    <main>
+
+        <section id="apps">
+
+            <h2 class="section-title">Our Apps</h2>
+
+            <!-- おすしカウンター -->
+
+            <article class="app-card">
+
+                <div class="app-heading">
+
+                    <img class="app-icon"
+                         src="./sushi-counter/osushi-icon.png"
+                         alt="おすしカウンターのアプリアイコン"
+                         width="88"
+                         height="88">
+
+                    <div>
+                        <h3 class="app-name">
+                            おすしカウンター
+                        </h3>
+
+                        <p class="platform">
+                            Android アプリ
+                        </p>
+
+                        <p class="app-catchphrase">
+                            回転寿司をもっと楽しく！
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="app-description">
+                    お寿司のお皿をタップで記録！<br>
+                    1人でも2人でも使える、
+                    着せ替え自由なカウンターアプリです。
+                    お皿の枚数やお会計を手軽に管理できます。
+                </p>
+
+                <a class="play-button"
+                   href="https://play.google.com/store/apps/details?id=com.murasakiboshi.osushicounter"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ▷ Google Play で見る
+                </a>
+
+                <p class="privacy-link">
+                    <a href="./sushi-counter/privacy.html">
+                        プライバシーポリシー
+                    </a>
+                </p>
+
+            </article>
+
+            <!-- 新しいアプリのお知らせ -->
+
+            <div class="coming-soon">
+
+                <div class="small-stars" aria-hidden="true">
+                    ✧ ✦ ✧
+                </div>
+
+                <h3>Coming Soon...</h3>
+
+                <p>
+                    新しいアプリも制作中です。<br>
+                    お楽しみに！
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="contact" id="contact">
+
+            <h2>お問い合わせ</h2>
+
+            <p>
+                <a href="mailto:murasakiboshi.apps@gmail.com">
+                    murasakiboshi.apps@gmail.com
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 MURASAKIBOSHI
+    </footer>
+
+</body>
+</html>
