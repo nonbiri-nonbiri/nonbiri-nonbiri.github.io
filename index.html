@@ -62,6 +62,50 @@
             font-size: 17px;
             font-weight: bold;
             letter-spacing: 1px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .logo-mark {
+            position: relative;
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+        }
+        
+        .logo-main-star {
+            position: absolute;
+            left: 7px;
+            top: 7px;
+            font-size: 12px;
+            line-height: 1;
+        }
+        
+        .logo-small-star {
+            position: absolute;
+            font-size: 6px;
+            line-height: 1;
+            color: #a78ccc;
+        }
+        
+        .logo-small-star.star-1 {
+            left: 1px;
+            top: 2px;
+        }
+        
+        .logo-small-star.star-2 {
+            right: 1px;
+            top: 4px;
+        }
+        
+        .logo-small-star.star-3 {
+            left: 4px;
+            bottom: 1px;
+        }
+        
+        .logo-text {
+            display: inline-block;
         }
 
         nav {
@@ -275,6 +319,22 @@
             .logo {
                 font-size: 14px;
                 letter-spacing: 0.5px;
+                gap: 6px;
+            }
+            
+            .logo-mark {
+                width: 18px;
+                height: 18px;
+            }
+            
+            .logo-main-star {
+                left: 6px;
+                top: 6px;
+                font-size: 10px;
+            }
+            
+            .logo-small-star {
+                font-size: 5px;
             }
 
             nav {
@@ -328,7 +388,13 @@
     <header>
         <div class="header-inner">
             <a class="logo" href="./">
-                ✦ MURASAKIBOSHI
+                <span class="logo-mark" aria-hidden="true">
+                    <span class="logo-main-star">✦</span>
+                    <span class="logo-small-star star-1">✦</span>
+                    <span class="logo-small-star star-2">✦</span>
+                    <span class="logo-small-star star-3">✦</span>
+                </span>
+                <span class="logo-text">MURASAKIBOSHI</span>
             </a>
 
             <nav>
